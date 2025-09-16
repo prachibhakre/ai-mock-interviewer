@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",                       // Latest JavaScript target
+    "module": "ESNext",                       // Use ES modules
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],// Include DOM and modern JS features
+    "allowJs": true,                          // Allow JavaScript files
+    "skipLibCheck": true,                      // Skip type checking of declaration files
+    "esModuleInterop": true,                   // Support for default imports from CommonJS modules
+    "allowSyntheticDefaultImports": true,     // Allow default imports even if module has no default export
+    "strict": true,                            // Enable all strict type-checking options
+    "forceConsistentCasingInFileNames": true, // Enforce consistent file casing
+    "moduleResolution": "Node",                // Module resolution strategy
+    "resolveJsonModule": true,                 // Import JSON modules
+    "isolatedModules": true,                   // Ensure each file is a module
+    "noEmit": true,                            // Don't emit compiled output (for type checking only)
+    "baseUrl": ".",                            // Base path for module resolution
+    "paths": {
+      "@/*": ["./src/*"]                       // Alias for src folder
+    },
+    "jsx": "react-jsx"                          // Use React 17+ JSX transform
+  },
+  "include": ["src"],                          // Files to include
+  "exclude": ["node_modules", "dist"]          // Files to exclude
+}
